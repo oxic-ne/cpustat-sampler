@@ -1,0 +1,16 @@
+[package]
+name = "cpustat-sampler"
+version = "0.1.0"
+edition = "2021"
+authors = ["Bastien Dupont"]
+license = "MIT"
+
+[dependencies]
+
+[lib]
+name = "cpustat"
+path = "src/lib.rs"
+
+[[bin]]
+name = "cpustat"
+path = "src/main.rs"
